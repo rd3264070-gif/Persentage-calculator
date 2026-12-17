@@ -1,4 +1,5 @@
 
+
 name: Build Percentage Calculator APK
 
 on:
@@ -17,7 +18,8 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
+      - name: Setup Android SDK
+        run: yes | sdkmanager --licenses
 
       - name: Install Android components
         run: |
